@@ -1,0 +1,2 @@
+regime,set,AP,AP_min,AP_max,AUC,recall_1pct,recall_5pct,dAP_vs_none_all
+all,none,0.5117,0.4764,0.5519,0.8669,0.2326,0.5186,0.0

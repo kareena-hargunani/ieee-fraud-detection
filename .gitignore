@@ -1,0 +1,39 @@
+# Python and OS files
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Kaggle competition data: large, and the competition rules do not allow redistributing it
+/*.csv
+/*.csv.gz
+
+# Output of export_sample.py (a sample of the competition data)
+/sample*.csv
+
+# Personal working files
+/archive/
+/README_draft.md
+
+# Generated output: ignore everything in eda_out except the results the README cites
+/eda_out/*
+!/eda_out/curves.png
+!/eda_out/curves_points.csv
+!/eda_out/tune_best.json
+!/eda_out/tune_stage1.csv
+!/eda_out/tune_stage2.csv
+!/eda_out/replay_tuned.csv
+!/eda_out/final_tuned.csv
+!/eda_out/baseline_logreg_results.csv
+!/eda_out/ablation_results_native_grid.csv
+!/eda_out/ablation_summary_native_grid.csv
+!/eda_out/ablation_results_noCDV.csv
+!/eda_out/ablation_summary_noCDV.csv
+!/eda_out/ablation_results_gap30.csv
+!/eda_out/ablation_summary_gap30.csv
+!/eda_out/unsup_results.csv
+!/eda_out/unsup_summary.csv
+!/eda_out/timing_results.csv
+!/eda_out/timing_summary.csv

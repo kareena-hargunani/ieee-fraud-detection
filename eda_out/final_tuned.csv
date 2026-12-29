@@ -1,0 +1,2 @@
+set,regime,n_fit,n_val,val_fraud_rate,model,n_estimators,learning_rate,num_leaves,min_child_samples,subsample,colsample_bytree,reg_lambda,AP,AUC,recall@1%,precision@1%,recall@5%,precision@5%
+none,all,413378,177162,0.03457,lightgbm,1000,0.05,255,20,0.6,0.9,0.0,0.60454,0.91994,0.26482,0.91587,0.64163,0.44367

@@ -1,0 +1,4 @@
+model,AP,AUC,recall@1%,recall@5%,dollar_recall@1%,dollar_recall@5%,n_fit,fit_s,score_ms_per_1000,single_row_ms_p50,single_row_ms_p95,model_mb,n_trees,fit_s_x_default,score_ms_per_1000_x_default,single_row_ms_p50_x_default,model_mb_x_default
+logreg,0.4692,0.8618,0.2204,0.488,0.1359,0.3807,344481,42.19,18.09,24.495,24.809,0.37,,1.8843,2.0769,97.2024,0.0976
+default,0.6091,0.914,0.2378,0.6043,0.1553,0.5222,344481,22.39,8.71,0.252,0.267,3.79,500.0,1.0,1.0,1.0,1.0
+tuned,0.6229,0.912,0.2373,0.6179,0.1633,0.5429,344481,61.65,31.14,0.367,0.459,28.96,1000.0,2.7535,3.5752,1.4563,7.6412
